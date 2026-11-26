@@ -30,7 +30,6 @@ export const metadata: Metadata = {
     title: "Student Note",
   },
   icons: {
-    icon: "/icon.svg",
     apple: "/icon.svg",
   },
 };
